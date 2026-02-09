@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | PixelForge Studio</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Pixel<span>Forge</span> Studio</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="games.html">Games</a>
+                    <a href="team.html">Team</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="support.html">Support</a>
+                    <a href="contact.html" class="active">Contact</a>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="height: 100px;"></div>
+
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Get In Touch</h1>
+                <p>Have a business inquiry or just want to say hello?</p>
+            </div>
+
+            <div style="display: flex; gap: 50px; margin-top: 40px; flex-wrap: wrap;">
+
+                <div style="flex: 1; min-width: 300px;">
+                    <div
+                        style="background-color: var(--bg-card); padding: 30px; border: 1px solid var(--border-color); height: 100%;">
+                        <h3 style="color: var(--accent-magenta); margin-bottom: 20px;">Contact Info</h3>
+
+                        <div style="margin-bottom: 20px;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-cyan); width: 25px;"></i>
+                            <span>1234 Cyber Avenue, Neo-Tokyo District, CA 90210</span>
+                        </div>
+
+                        <div style="margin-bottom: 20px;">
+                            <i class="fas fa-envelope" style="color: var(--accent-cyan); width: 25px;"></i>
+                            <span>hello@pixelforge.studio</span>
+                        </div>
+
+                        <div style="margin-bottom: 20px;">
+                            <i class="fas fa-phone" style="color: var(--accent-cyan); width: 25px;"></i>
+                            <span>+1 (555) 0199-888</span>
+                        </div>
+
+                        <h4 style="margin-top: 30px; margin-bottom: 15px;">Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="flex: 1; min-width: 300px;">
+                    <form id="contact-form"
+                        style="background-color: var(--bg-card); padding: 30px; border: 1px solid var(--border-color);">
+                        <div class="success-message">Message sent! We'll be in touch shortly. (Mock)</div>
+
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Your Name">
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="Your Email">
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <select name="subject" class="form-control">
+                                <option value="">Select Subject</option>
+                                <option value="business">Business Inquiry</option>
+                                <option value="press">Press / Media</option>
+                                <option value="careers">Careers</option>
+                                <option value="general">General</option>
+                            </select>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" class="form-control"
+                                placeholder="Type your message here..."></textarea>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container copyright">
+            &copy; 2026 PixelForge Studio. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

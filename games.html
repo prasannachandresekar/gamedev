@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games | PixelForge Studio</title>
+
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Pixel<span>Forge</span> Studio</a>
+
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="games.html" class="active">Games</a>
+                    <a href="team.html">Team</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="support.html">Support</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html" class="btn btn-primary" style="padding:10px 14px;">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="height: 110px;"></div>
+
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Game Library</h1>
+                <p style="text-align:center; color: var(--text-secondary); max-width: 850px; margin: 0 auto;">
+                    Explore our complete catalog — from speed demons to story epics, from nightmares to zero-gravity
+                    chaos.
+                </p>
+            </div>
+
+            <!-- Filters (your main.js already handles these) -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Games</button>
+                <button class="filter-btn" data-filter="action">Action</button>
+                <button class="filter-btn" data-filter="rpg">RPG</button>
+                <button class="filter-btn" data-filter="racing">Racing</button>
+                <button class="filter-btn" data-filter="horror">Horror</button>
+                <button class="filter-btn" data-filter="indie">Indie</button>
+            </div>
+
+            <div class="games-grid" style="margin-top: 35px;">
+
+                <!-- Neon Drift -->
+                <div class="game-card game-filter" data-genre="racing action">
+                    <div class="game-poster">
+                        <div class="game-status">Released</div>
+                        <img src="images/neon-drift.jpg" alt="Neon Drift Poster" />
+                        <div class="poster-overlay">
+                            <h3>Neon Drift</h3>
+                            <p>Rain. Neon. 400mph.</p>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Neon Drift</h3>
+                        <span class="game-genre">Cyberpunk Racing</span>
+                        <div style="margin: 10px 0;">
+                            <i class="fab fa-windows"></i> <i class="fab fa-playstation"></i> <i
+                                class="fab fa-xbox"></i>
+                        </div>
+                        <a href="game-details.html" class="btn btn-primary" style="width:100%; text-align:center;">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Eclipse Protocol -->
+                <div class="game-card game-filter" data-genre="action">
+                    <div class="game-poster">
+                        <div class="game-status">Beta</div>
+                        <img src="images/eclipse-protocol.jpg" alt="Eclipse Protocol Poster" />
+                        <div class="poster-overlay">
+                            <h3>Eclipse Protocol</h3>
+                            <p>Squad tactics in zero gravity.</p>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Eclipse Protocol</h3>
+                        <span class="game-genre">Sci-Fi Tactical Shooter</span>
+                        <div style="margin: 10px 0;">
+                            <i class="fab fa-windows"></i>
+                        </div>
+                        <a href="game-details.html" class="btn btn-primary" style="width:100%; text-align:center;">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Skybound Saga -->
+                <div class="game-card game-filter" data-genre="rpg">
+                    <div class="game-poster">
+                        <div class="game-status">In Development</div>
+                        <img src="images/skybound-saga.jpg" alt="Skybound Saga Poster" />
+                        <div class="poster-overlay">
+                            <h3>Skybound Saga</h3>
+                            <p>Dragons above the clouds.</p>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Skybound Saga</h3>
+                        <span class="game-genre">Fantasy RPG</span>
+                        <div style="margin: 10px 0;">
+                            <i class="fab fa-windows"></i> <i class="fab fa-playstation"></i>
+                        </div>
+                        <a href="game-details.html" class="btn btn-primary" style="width:100%; text-align:center;">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Wraithline -->
+                <div class="game-card game-filter" data-genre="horror">
+                    <div class="game-poster">
+                        <div class="game-status">In Development</div>
+                        <img src="images/wraithline.jpg" alt="Wraithline Poster" />
+                        <div class="poster-overlay">
+                            <h3>Wraithline</h3>
+                            <p>The fog remembers your name.</p>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Wraithline</h3>
+                        <span class="game-genre">Horror Survival</span>
+                        <div style="margin: 10px 0;">
+                            <i class="fab fa-windows"></i> <i class="fab fa-steam"></i>
+                        </div>
+                        <a href="game-details.html" class="btn btn-primary" style="width:100%; text-align:center;">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Mecha Bloom -->
+                <div class="game-card game-filter" data-genre="indie action">
+                    <div class="game-poster">
+                        <div class="game-status">Released</div>
+                        <img src="images/mecha-bloom.jpg" alt="Mecha Bloom Poster" />
+                        <div class="poster-overlay">
+                            <h3>Mecha Bloom</h3>
+                            <p>A war machine learns mercy.</p>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Mecha Bloom</h3>
+                        <span class="game-genre">Indie Action</span>
+                        <div style="margin: 10px 0;">
+                            <i class="fab fa-windows"></i> <i class="fab fa-steam"></i>
+                        </div>
+                        <a href="game-details.html" class="btn btn-primary" style="width:100%; text-align:center;">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Zero Gravity Arena -->
+                <div class="game-card game-filter" data-genre="action indie">
+                    <div class="game-poster">
+                        <div class="game-status">Alpha</div>
+                        <img src="images/zero-gravity-arena.jpg" alt="Zero Gravity Arena Poster" />
+                        <div class="poster-overlay">
+                            <h3>Zero Gravity Arena</h3>
+                            <p>Momentum is the real weapon.</p>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Zero Gravity Arena</h3>
+                        <span class="game-genre">Multiplayer Sports</span>
+                        <div style="margin: 10px 0;">
+                            <i class="fab fa-windows"></i>
+                        </div>
+                        <a href="game-details.html" class="btn btn-primary" style="width:100%; text-align:center;">View
+                            Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container copyright">
+            &copy; 2026 PixelForge Studio. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

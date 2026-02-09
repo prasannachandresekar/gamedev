@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up | PixelForge Studio</title>
+
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+    <style>
+        .auth-wrap {
+            padding-top: 140px;
+            padding-bottom: 80px;
+        }
+
+        .auth-card {
+            max-width: 520px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 34px;
+        }
+
+        .auth-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .auth-sub {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 28px;
+        }
+
+        .auth-links {
+            text-align: center;
+            margin-top: 18px;
+            color: var(--text-secondary);
+        }
+
+        .auth-links a {
+            color: var(--accent-cyan);
+            text-decoration: none;
+        }
+
+        .auth-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Pixel<span>Forge</span> Studio</a>
+
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="games.html">Games</a>
+                    <a href="team.html">Team</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="support.html">Support</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html" class="active">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="auth-wrap">
+        <div class="container">
+
+            <div class="auth-card">
+                <h1 class="auth-title">Create Account</h1>
+                <p class="auth-sub">Join the forge. Get beta invites and updates.</p>
+
+                <div class="success-message" style="display:none;"></div>
+
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" name="username" class="form-control" placeholder="Your gamer tag" />
+                        <div class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="email" class="form-control" placeholder="you@email.com" />
+                        <div class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" name="password" class="form-control" placeholder="••••••••" />
+                        <div class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" name="confirm" class="form-control" placeholder="••••••••" />
+                        <div class="error-message"></div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Sign Up</button>
+
+                    <div class="auth-links">
+                        Already have an account?
+                        <a href="login.html">Login</a>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container copyright">
+            &copy; 2026 PixelForge Studio. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("signup-form");
+            const msg = document.querySelector(".success-message");
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                const username = form.username;
+                const email = form.email;
+                const password = form.password;
+                const confirm = form.confirm;
+
+                // reset UI
+                msg.style.display = "none";
+                msg.textContent = "";
+                form.querySelectorAll(".error-message").forEach(el => el.textContent = "");
+                form.querySelectorAll(".form-control").forEach(el => el.style.borderColor = "var(--border-color)");
+
+                let valid = true;
+
+                const showError = (input, text) => {
+                    input.style.borderColor = "#ff4444";
+                    input.nextElementSibling.textContent = text;
+                    valid = false;
+                };
+
+                if (!username.value.trim()) showError(username, "Username is required");
+                if (!email.value.trim()) showError(email, "Email is required");
+                if (!password.value.trim()) showError(password, "Password is required");
+                if (!confirm.value.trim()) showError(confirm, "Confirm your password");
+
+                if (password.value.trim() && confirm.value.trim() && password.value !== confirm.value) {
+                    showError(confirm, "Passwords do not match");
+                }
+
+                if (!valid) return;
+
+                // fake signup -> auto login
+                localStorage.setItem("pf_logged_in", "true");
+                localStorage.setItem("pf_user_email", email.value.trim());
+                localStorage.setItem("pf_user_name", username.value.trim());
+
+                msg.style.display = "block";
+                msg.textContent = "Account created! Redirecting...";
+
+                setTimeout(() => {
+                    window.location.href = "index.html";
+                }, 1300);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

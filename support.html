@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | PixelForge Studio</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Pixel<span>Forge</span> Studio</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="games.html">Games</a>
+                    <a href="team.html">Team</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="support.html" class="active">Support</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="height: 100px;"></div>
+
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Support Center</h1>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <h2 style="margin-bottom: 20px; color: var(--accent-cyan);">Frequently Asked Questions</h2>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3>How do I access the Neon Drift Beta?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>You can sign up for the beta on the game details page. Invites are sent out in waves
+                                every Friday.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3>What platforms are supported?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Most of our games differ, but we generally support PC (Steam/Epic), PlayStation 5, and
+                                Xbox Series X/S.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3>My game is crashing on startup.</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Please ensure your GPU drivers are up to date. If the issue persists, submit a ticket
+                                below with your dxdiag file.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-40">
+                    <h2 style="margin-bottom: 20px; color: var(--accent-magenta); text-align: center;">Submit a Ticket
+                    </h2>
+
+                    <div class="success-message">Your ticket has been submitted! We will respond within 24 hours. (Mock)
+                    </div>
+
+                    <form id="support-form"
+                        style="background-color: var(--bg-card); padding: 30px; border: 1px solid var(--border-color);">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Your Username">
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="contact@email.com">
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Game</label>
+                            <select name="game" class="form-control">
+                                <option value="">Select a Game</option>
+                                <option value="neon-drift">Neon Drift</option>
+                                <option value="eclipse-protocol">Eclipse Protocol</option>
+                                <option value="skybound-saga">Skybound Saga</option>
+                                <option value="wraithline">Wraithline</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Issue Type</label>
+                            <select name="issueType" class="form-control">
+                                <option value="">Select Issue Type</option>
+                                <option value="bug">Bug Report</option>
+                                <option value="account">Account Issue</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="billing">Billing</option>
+                            </select>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" class="form-control"
+                                placeholder="Describe your issue..."></textarea>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Ticket</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container copyright">
+            &copy; 2026 PixelForge Studio. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
